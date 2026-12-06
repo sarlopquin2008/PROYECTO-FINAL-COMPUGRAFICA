@@ -1,0 +1,1 @@
+Cordial saludo profesor, este mensaje es de parte de Sara y Karen, esperemos le guste el juego, aquí está el documento técnico y en la carpeta Build está el export hecho en Unity, puede ejecutar el juego dando doble click sobre la aplicación "LaReliquiaPerdida.exe" ubicado en "Build/LaReliquiaPerdida"
